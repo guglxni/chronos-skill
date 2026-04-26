@@ -1,6 +1,6 @@
 ---
 name: chronos
-description: Investigate data quality incidents, blast radius, and root cause analysis using the CHRONOS autonomous RCA agent. Trigger: /chronos
+description: "Investigate data quality incidents — root cause analysis, blast radius, lineage traversal — via the CHRONOS autonomous RCA agent"
 trigger: /chronos
 ---
 
